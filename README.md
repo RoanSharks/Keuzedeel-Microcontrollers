@@ -100,7 +100,7 @@ De RP2040 Zero wordt geprogrammeerd in CircuitPython.
 
 Bestand:
 
-- `include/ignore3/code.py`
+- `include/rp2040code/code.py`
 
 Gebruikte modules:
 
