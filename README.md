@@ -285,7 +285,7 @@ Resultaat:
 De RP2040-code is gecontroleerd met:
 
 ```powershell
-python -m py_compile include\ignore3\code.py
+python -m py_compile include\rp2040code\code.py
 ```
 
 Resultaat:
