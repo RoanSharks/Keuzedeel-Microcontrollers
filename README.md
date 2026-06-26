@@ -22,8 +22,6 @@
 
 Dit document beschrijft het project waarin een ESP8266 samenwerkt met een RP2040 Zero. Het systeem vormt een draadloze webinterface waarmee een telefoon als toetsenbord kan worden gebruikt. De ESP8266 verzorgt de wifi-verbinding, de webpagina, de statusinformatie en het OLED-scherm. De RP2040 Zero ontvangt opdrachten via UART en voert deze uit als USB-HID toetsenbordcommando's.
 
-De documentatie is opgesteld volgens de richtlijnen voor Nederlandse verslagen: er is een duidelijke indeling met inleiding, kern en slot, de gebruikte hardware en software zijn beschreven, de werking wordt uitgelegd en de testactiviteiten zijn opgenomen.
-
 ## 2. Doel van het project
 
 Het doel van het project is het bouwen van een kleine programmeerbare elektronische schakeling waarmee apparatuur kan worden aangestuurd. In dit geval wordt een computer of ander USB-apparaat aangestuurd via een RP2040 Zero die zich gedraagt als toetsenbord.
