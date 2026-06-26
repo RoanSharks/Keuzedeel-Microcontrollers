@@ -2,7 +2,6 @@
 
 **Naam:** Roan  
 **Project:** ESP8266 - RP2040 Zero Cyberdeck Keyboard  
-**Opleiding/niveau:** MBO, aansturing van apparatuur  
 **Datum:** 26 juni 2026  
 
 ## Inhoudsopgave
